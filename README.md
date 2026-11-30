@@ -16,6 +16,19 @@
 
 ---
 
+## 界面预览
+
+<p align="center">
+  <img src="docs/screenshots/home-light.jpg" width="49%" alt="首页（日间模式）">
+  <img src="docs/screenshots/home-dark.jpg" width="49%" alt="首页（夜间模式）">
+</p>
+<p align="center">
+  <img src="docs/screenshots/tutorial.jpg" width="72%" alt="教程页">
+  <img src="docs/screenshots/mobile.jpg" width="24%" alt="移动端">
+</p>
+
+---
+
 ## 教程目录
 
 ### 第一章 Python 基础
@@ -80,6 +93,7 @@
 | `content/` | 25 篇教程的 Markdown 原文（含 YAML frontmatter） |
 | `articles/` | 两篇项目介绍文章 |
 | `static/images/` | 站点 Logo 与公众号二维码 |
+| `docs/screenshots/` | 网站界面截图（日间/夜间/教程页/移动端） |
 
 > 网站源代码维护在私有仓库中，不在本仓库内。本仓库用于沉淀教程内容、展示项目，不作为代码仓库。
 
