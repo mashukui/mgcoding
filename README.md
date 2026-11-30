@@ -121,7 +121,6 @@ python scripts/capture_screenshots.py
 - 网站：<https://mgcoding.com>
 - RSS：<https://mgcoding.com/rss.xml>
 - GitHub：<https://github.com/mashukui>
-- 备案：冀ICP备2026019267号-1
 
 ---
 
