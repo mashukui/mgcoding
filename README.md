@@ -94,8 +94,19 @@
 | `articles/` | 两篇项目介绍文章 |
 | `static/images/` | 站点 Logo 与公众号二维码 |
 | `docs/screenshots/` | 网站界面截图（日间/夜间/教程页/移动端） |
+| `scripts/` | 截图抓取脚本 |
 
 > 网站源代码维护在私有仓库中，不在本仓库内。本仓库用于沉淀教程内容、展示项目，不作为代码仓库。
+
+### 重新生成截图
+
+```bash
+pip install playwright pillow
+python -m playwright install chromium   # 本机已安装 Chrome 可跳过
+python scripts/capture_screenshots.py
+```
+
+脚本默认抓取 `https://mgcoding.com`，输出到 `docs/screenshots/`；也可以用 `--base-url` 指定其他地址。
 
 ---
 
